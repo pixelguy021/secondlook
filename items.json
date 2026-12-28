@@ -1,0 +1,883 @@
+[
+ {
+  "id": "q000",
+  "doc": "4772",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the name of the company?",
+  "answers": [
+   "ITC Limited"
+  ]
+ },
+ {
+  "id": "q001",
+  "doc": "4780",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "Who was the director having the highest number of options ?",
+  "answers": [
+   "y. c. deveshwar",
+   "Y.  C. Deveshwar"
+  ]
+ },
+ {
+  "id": "q002",
+  "doc": "5181",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What percentage of smokers feel the need to find more excitement and sensation in life?",
+  "answers": [
+   "70%",
+   "70"
+  ]
+ },
+ {
+  "id": "q003",
+  "doc": "4806",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What is the name of the company?",
+  "answers": [
+   "ITC LIMITED",
+   "ITC Limited"
+  ]
+ },
+ {
+  "id": "q004",
+  "doc": "5185",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the title of the document ?",
+  "answers": [
+   "The Environment"
+  ]
+ },
+ {
+  "id": "q005",
+  "doc": "6986",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What is cost of liquid nitrogen",
+  "answers": [
+   "$200",
+   "200"
+  ]
+ },
+ {
+  "id": "q006",
+  "doc": "14228",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "Which college's name is specified in the logo?",
+  "answers": [
+   "meharry medical college",
+   "MEHARRY MEDICAL COLLEGE"
+  ]
+ },
+ {
+  "id": "q007",
+  "doc": "4779",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "Which branch of Scissors has been launched on Kerala and Tamil Nadu?",
+  "answers": [
+   "Scissors Menthol Fresh",
+   "Menthol Fresh"
+  ]
+ },
+ {
+  "id": "q008",
+  "doc": "5189",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the page no mentioned in this document?",
+  "answers": [
+   "16"
+  ]
+ },
+ {
+  "id": "q009",
+  "doc": "9252",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "How many children were found to be unsatisfactory for study and returned ?",
+  "answers": [
+   "seven",
+   "7"
+  ]
+ },
+ {
+  "id": "q010",
+  "doc": "9253",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "How many rats were were fed the control diet?",
+  "answers": [
+   "TEN",
+   "ten",
+   "ten male rats"
+  ]
+ },
+ {
+  "id": "q011",
+  "doc": "4826",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What is the name of the company?",
+  "answers": [
+   "ITC Limited"
+  ]
+ },
+ {
+  "id": "q012",
+  "doc": "9307",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "Who has prepared the directory of services?",
+  "answers": [
+   "PLATTE COUNTY VOLUNTEERS AGAINST HUNGER",
+   "Platte county volunteers against hunger"
+  ]
+ },
+ {
+  "id": "q013",
+  "doc": "9265",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What is the population in the county 'Scott' ?",
+  "answers": [
+   "34,400"
+  ]
+ },
+ {
+  "id": "q014",
+  "doc": "14184",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the service provided by 'Container Services' for the frozen shipments from west coast to Hawaii ?",
+  "answers": [
+   "ltl service",
+   "LTL Service",
+   "LTL"
+  ]
+ },
+ {
+  "id": "q015",
+  "doc": "9257",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "As per NIH's belief, who are the persons most capable of evaluating a scientific field?",
+  "answers": [
+   "scientists",
+   "scientists themselves"
+  ]
+ },
+ {
+  "id": "q016",
+  "doc": "9419",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the subject of the memorandum ?",
+  "answers": [
+   "Steering Committee Meeting",
+   "Steering committee Meeting"
+  ]
+ },
+ {
+  "id": "q017",
+  "doc": "4848",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What is the brand name of the chips/snacks produced by ITC?",
+  "answers": [
+   "bingo",
+   "Bingo!"
+  ]
+ },
+ {
+  "id": "q018",
+  "doc": "5232",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the title of the document ?",
+  "answers": [
+   "Menopausal Health Publication Management"
+  ]
+ },
+ {
+  "id": "q019",
+  "doc": "5238",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What is the Date Assigned as per the document?",
+  "answers": [
+   "January 18, 2005"
+  ]
+ },
+ {
+  "id": "q020",
+  "doc": "14304",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the name of the institute mentioned in the title?",
+  "answers": [
+   "swanson center for nutrition",
+   "Swanson center for nutrition"
+  ]
+ },
+ {
+  "id": "q021",
+  "doc": "4847",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What is the brand name of the 'Atta with multigrains'  shown in the picture?",
+  "answers": [
+   "Aashirvaad"
+  ]
+ },
+ {
+  "id": "q022",
+  "doc": "4843",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the name of the company?",
+  "answers": [
+   "ITC Limited"
+  ]
+ },
+ {
+  "id": "q023",
+  "doc": "4850",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What is the brand name of the first set of personal care products advertised?",
+  "answers": [
+   "essenza di wills",
+   "Essenza Di Wills"
+  ]
+ },
+ {
+  "id": "q024",
+  "doc": "4964",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the Page Number?",
+  "answers": [
+   "34"
+  ]
+ },
+ {
+  "id": "q025",
+  "doc": "14314",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "In which sea did the sea bird wreck occur ?",
+  "answers": [
+   "the irish sea",
+   "Irish Sea",
+   "in the irish sea",
+   "The Irish Sea"
+  ]
+ },
+ {
+  "id": "q026",
+  "doc": "9305",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the No. of the population in Henry county?",
+  "answers": [
+   "19,000"
+  ]
+ },
+ {
+  "id": "q027",
+  "doc": "4851",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What is the name of the company?",
+  "answers": [
+   "itc limited",
+   "ITC Limited"
+  ]
+ },
+ {
+  "id": "q028",
+  "doc": "5258",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What type of form is the document ?",
+  "answers": [
+   "PROJECT ASSIGNMENT FORM"
+  ]
+ },
+ {
+  "id": "q029",
+  "doc": "214",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What is the title of the chart?",
+  "answers": [
+   "SARGASSO SEA TEMPERATURE",
+   "Sargasso sea temperature"
+  ]
+ },
+ {
+  "id": "q030",
+  "doc": "227",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "how much order is to be shipped to hong kong",
+  "answers": [
+   "18 million",
+   "18 million order",
+   "the 18 million order"
+  ]
+ },
+ {
+  "id": "q031",
+  "doc": "230",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What kind of a communication/letter  is this?",
+  "answers": [
+   "INTER-OFFICE CORRESPONDENCE",
+   "Inter-office correspondence"
+  ]
+ },
+ {
+  "id": "q032",
+  "doc": "1967",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the City and state for Point of Delivery?",
+  "answers": [
+   "Hartsville , TN",
+   "Hartsville, TN",
+   "Hartsville , TN 37074"
+  ]
+ },
+ {
+  "id": "q033",
+  "doc": "14317",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What is the page number?",
+  "answers": [
+   "- 2 -",
+   "2"
+  ]
+ },
+ {
+  "id": "q034",
+  "doc": "14325",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "Who is the IARW Chairman?",
+  "answers": [
+   "charles d. nesbit",
+   "Charles D. Nesbit"
+  ]
+ },
+ {
+  "id": "q035",
+  "doc": "14326",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "Who is inviting ?",
+  "answers": [
+   "the organizing committee",
+   "Organizing committee",
+   "The organizing committee"
+  ]
+ },
+ {
+  "id": "q036",
+  "doc": "234",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the issue date?",
+  "answers": [
+   "february 7, 1994",
+   "February 7, 1994"
+  ]
+ },
+ {
+  "id": "q037",
+  "doc": "244",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "How much Celando is needed?",
+  "answers": [
+   "94.7680"
+  ]
+ },
+ {
+  "id": "q038",
+  "doc": "248",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What date is written on this document?",
+  "answers": [
+   "4-30-92"
+  ]
+ },
+ {
+  "id": "q039",
+  "doc": "14336",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "which is the root node in the chart?",
+  "answers": [
+   "laboratory research division",
+   "LABORATORY RESEARCH DIVISION"
+  ]
+ },
+ {
+  "id": "q040",
+  "doc": "256",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "Where did the second trial run of the \"daubing dandy\" take place?",
+  "answers": [
+   "University of Maine"
+  ]
+ },
+ {
+  "id": "q041",
+  "doc": "258",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "From which source the data is taken in this document?",
+  "answers": [
+   "USMM 1/95-6/95, 12-Month Data"
+  ]
+ },
+ {
+  "id": "q042",
+  "doc": "262",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "Which brand's gold tipped version is proposed under \"Brand Extensions\"?",
+  "answers": [
+   "KOOLS"
+  ]
+ },
+ {
+  "id": "q043",
+  "doc": "14348",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "Which is the Fiscal Year End?",
+  "answers": [
+   "August 31, 1963"
+  ]
+ },
+ {
+  "id": "q044",
+  "doc": "266",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "Who is the R&D customer for the project  \"Water on Tobacco\" ?",
+  "answers": [
+   "METH DEV"
+  ]
+ },
+ {
+  "id": "q045",
+  "doc": "275",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What is the title of this page?",
+  "answers": [
+   "KOOL KS",
+   "Kool KS"
+  ]
+ },
+ {
+  "id": "q046",
+  "doc": "274",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "which reference results are shown in this chart?",
+  "answers": [
+   "1R4F REFERENCE RESULTS",
+   "1R4F reference"
+  ]
+ },
+ {
+  "id": "q047",
+  "doc": "284",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "what is the no of cut tobacco?",
+  "answers": [
+   "MT-778"
+  ]
+ },
+ {
+  "id": "q048",
+  "doc": "2381",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is BRC ?",
+  "answers": [
+   "Z86"
+  ]
+ },
+ {
+  "id": "q049",
+  "doc": "287",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "what is the heading of this page?",
+  "answers": [
+   "Consumer Dynamics GPC",
+   "Consumer Dynamics"
+  ]
+ },
+ {
+  "id": "q050",
+  "doc": "289",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the paper code of 1I/1NI/4SE?",
+  "answers": [
+   "12427"
+  ]
+ },
+ {
+  "id": "q051",
+  "doc": "1841",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "Who is the founder of CEI?",
+  "answers": [
+   "Fred L. Smith, Jr.",
+   "Fred L Smith jr."
+  ]
+ },
+ {
+  "id": "q052",
+  "doc": "2010",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the Proposal # ?",
+  "answers": [
+   "14-3006-14"
+  ]
+ },
+ {
+  "id": "q053",
+  "doc": "272",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What is the name of the instrument which monitors CO and CO2 from mainstream smoke?",
+  "answers": [
+   "Sidestream Smoke Chamber"
+  ]
+ },
+ {
+  "id": "q054",
+  "doc": "14332",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the page number?",
+  "answers": [
+   "12"
+  ]
+ },
+ {
+  "id": "q055",
+  "doc": "7010",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "By whom this document is origunaly signed ?",
+  "answers": [
+   "paul saltman",
+   "Paul Saltman"
+  ]
+ },
+ {
+  "id": "q056",
+  "doc": "295",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "Which nitrosamine is formed during the curing and smoking of tobacco?",
+  "answers": [
+   "NNK",
+   "4-(methylnitrosoamino)-1-(3-pyridyl)-1-butanone",
+   "NNK or 4-(methylnitrosoamino)-1-(3-pyridyl)-1-butanone"
+  ]
+ },
+ {
+  "id": "q057",
+  "doc": "9462",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What is the subject in this Memorandum?",
+  "answers": [
+   "change of due dates for monthly payroll recommendations for december - academic and nonacademic",
+   "Change of the Due Dates for Monthly Payroll Recommendations for December - Academic and Nonacademic"
+  ]
+ },
+ {
+  "id": "q058",
+  "doc": "4831",
+  "kind": "answerable",
+  "degraded": false,
+  "question": "What is the consolidated salary of Y. C. Deveshwar (Rs.lac)?",
+  "answers": [
+   "240.00"
+  ]
+ },
+ {
+  "id": "q059",
+  "doc": "5545",
+  "kind": "answerable",
+  "degraded": true,
+  "question": "What is the Invoice # specified at the top right of the document?",
+  "answers": [
+   "62272"
+  ]
+ },
+ {
+  "id": "q060",
+  "doc": "308",
+  "kind": "unanswerable",
+  "degraded": false,
+  "question": "As per NIH's belief, who are the persons most capable of evaluating a scientific field?",
+  "answers": []
+ },
+ {
+  "id": "q061",
+  "doc": "5302",
+  "kind": "unanswerable",
+  "degraded": true,
+  "question": "What is the subject of the memorandum ?",
+  "answers": []
+ },
+ {
+  "id": "q062",
+  "doc": "350",
+  "kind": "unanswerable",
+  "degraded": false,
+  "question": "What is the brand name of the chips/snacks produced by ITC?",
+  "answers": []
+ },
+ {
+  "id": "q063",
+  "doc": "14386",
+  "kind": "unanswerable",
+  "degraded": true,
+  "question": "What is the title of the document ?",
+  "answers": []
+ },
+ {
+  "id": "q064",
+  "doc": "4827",
+  "kind": "unanswerable",
+  "degraded": false,
+  "question": "What is the Date Assigned as per the document?",
+  "answers": []
+ },
+ {
+  "id": "q065",
+  "doc": "5694",
+  "kind": "unanswerable",
+  "degraded": true,
+  "question": "What is the name of the institute mentioned in the title?",
+  "answers": []
+ },
+ {
+  "id": "q066",
+  "doc": "14388",
+  "kind": "unanswerable",
+  "degraded": false,
+  "question": "What is the brand name of the 'Atta with multigrains'  shown in the picture?",
+  "answers": []
+ },
+ {
+  "id": "q067",
+  "doc": "302",
+  "kind": "unanswerable",
+  "degraded": true,
+  "question": "What is the name of the company?",
+  "answers": []
+ },
+ {
+  "id": "q068",
+  "doc": "4835",
+  "kind": "unanswerable",
+  "degraded": false,
+  "question": "What is the brand name of the first set of personal care products advertised?",
+  "answers": []
+ },
+ {
+  "id": "q069",
+  "doc": "5324",
+  "kind": "unanswerable",
+  "degraded": true,
+  "question": "What is the Page Number?",
+  "answers": []
+ },
+ {
+  "id": "q070",
+  "doc": "4837",
+  "kind": "unanswerable",
+  "degraded": false,
+  "question": "In which sea did the sea bird wreck occur ?",
+  "answers": []
+ },
+ {
+  "id": "q071",
+  "doc": "310",
+  "kind": "unanswerable",
+  "degraded": true,
+  "question": "What is the No. of the population in Henry county?",
+  "answers": []
+ },
+ {
+  "id": "q072",
+  "doc": "304",
+  "kind": "unanswerable",
+  "degraded": false,
+  "question": "What is the name of the company?",
+  "answers": []
+ },
+ {
+  "id": "q073",
+  "doc": "4856",
+  "kind": "unanswerable",
+  "degraded": true,
+  "question": "What type of form is the document ?",
+  "answers": []
+ },
+ {
+  "id": "q074",
+  "doc": "14865",
+  "kind": "unanswerable",
+  "degraded": false,
+  "question": "What is the title of the chart?",
+  "answers": []
+ },
+ {
+  "id": "q075",
+  "doc": "11752",
+  "kind": "unanswerable",
+  "degraded": true,
+  "question": "how much order is to be shipped to hong kong",
+  "answers": []
+ },
+ {
+  "id": "q076",
+  "doc": "306",
+  "kind": "unanswerable",
+  "degraded": false,
+  "question": "What kind of a communication/letter  is this?",
+  "answers": []
+ },
+ {
+  "id": "q077",
+  "doc": "1982",
+  "kind": "unanswerable",
+  "degraded": true,
+  "question": "What is the City and state for Point of Delivery?",
+  "answers": []
+ },
+ {
+  "id": "q078",
+  "doc": "4877",
+  "kind": "unanswerable",
+  "degraded": false,
+  "question": "What is the page number?",
+  "answers": []
+ },
+ {
+  "id": "q079",
+  "doc": "4884",
+  "kind": "unanswerable",
+  "degraded": true,
+  "question": "Who is the IARW Chairman?",
+  "answers": []
+ },
+ {
+  "id": "q080",
+  "doc": "309",
+  "kind": "unanswerable",
+  "degraded": false,
+  "question": "Who is inviting ?",
+  "answers": []
+ },
+ {
+  "id": "q081",
+  "doc": "6095",
+  "kind": "unanswerable",
+  "degraded": true,
+  "question": "What is the issue date?",
+  "answers": []
+ },
+ {
+  "id": "q082",
+  "doc": "4891",
+  "kind": "unanswerable",
+  "degraded": false,
+  "question": "How much Celando is needed?",
+  "answers": []
+ },
+ {
+  "id": "q083",
+  "doc": "4893",
+  "kind": "unanswerable",
+  "degraded": true,
+  "question": "What date is written on this document?",
+  "answers": []
+ },
+ {
+  "id": "q084",
+  "doc": "13540",
+  "kind": "unanswerable",
+  "degraded": false,
+  "question": "which is the root node in the chart?",
+  "answers": []
+ },
+ {
+  "id": "q085",
+  "doc": "4331",
+  "kind": "unanswerable",
+  "degraded": true,
+  "question": "Where did the second trial run of the \"daubing dandy\" take place?",
+  "answers": []
+ },
+ {
+  "id": "q086",
+  "doc": "6473",
+  "kind": "unanswerable",
+  "degraded": false,
+  "question": "From which source the data is taken in this document?",
+  "answers": []
+ },
+ {
+  "id": "q087",
+  "doc": "4894",
+  "kind": "unanswerable",
+  "degraded": true,
+  "question": "Which brand's gold tipped version is proposed under \"Brand Extensions\"?",
+  "answers": []
+ },
+ {
+  "id": "q088",
+  "doc": "271",
+  "kind": "unanswerable",
+  "degraded": false,
+  "question": "Which is the Fiscal Year End?",
+  "answers": []
+ },
+ {
+  "id": "q089",
+  "doc": "4898",
+  "kind": "unanswerable",
+  "degraded": true,
+  "question": "Who is the R&D customer for the project  \"Water on Tobacco\" ?",
+  "answers": []
+ }
+]
